@@ -1,0 +1,61 @@
+# --- Seus pins (core) ---
+
+# Utilitários ASGI usados pelo Django; garante compatibilidade async/await.
+asgiref==3.9.1
+
+# Framework web base (MVT); ORM, migrações, admin, etc.
+Django==5.2.5
+
+# Toolkit para construir APIs REST no Django (serializers, viewsets, browsable API).
+djangorestframework==3.16.1
+
+# Autenticação via JWT integrada ao DRF (obtain/refresh/verify tokens).
+djangorestframework_simplejwt==5.5.1
+
+# Implementação de JSON Web Tokens usada pelo Simple JWT.
+PyJWT==2.10.1
+
+# Parser de SQL usado internamente pelo Django (ex.: formatação/migrações).
+sqlparse==0.5.3
+
+
+# --- Essenciais para a API e integração com front ---
+
+# Filtros declarativos na camada de view/serializer (ex.: ?status=opened&severity=H).
+django-filter
+
+# Geração de schema OpenAPI 3 para o DRF ("/schema/"), com suporte a componentes.
+drf-spectacular
+
+# Assets estáticos (Swagger UI, ReDoc) empacotados para usar com o Spectacular.
+drf-spectacular-sidecar
+
+# Cabeçalhos CORS p/ permitir o front (React) consumir a API de outro domínio.
+django-cors-headers
+
+# Leitura de variáveis do .env e conversão de tipos (config por ambiente).
+django-environ
+
+# Driver PostgreSQL (psycopg3) com binários prontos — ótimo para dev.
+psycopg[binary]
+
+# Manipulação de imagens (obrigatório p/ ImageField e thumbnails básicos).
+Pillow
+
+
+# --- Úteis (opcionais) ---
+
+# Detecta MIME/type por “magic numbers” — útil p/ validar anexos no upload.
+python-magic
+
+# Remove arquivos de File/ImageField quando o registro é atualizado/excluído.
+django-cleanup
+
+# Utilitários de dev: shell_plus, runserver_plus, graph_models, jobs, etc.
+django-extensions
+
+# Backend de cache/session com Redis (desempenho, rate limit, throttling).
+django-redis
+
+# Limitador de requisições (por IP/usuário) para proteger endpoints sensíveis.
+django-ratelimit

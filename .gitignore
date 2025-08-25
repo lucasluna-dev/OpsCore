@@ -1,0 +1,114 @@
+# =============== SO / IDEs ==================
+# macOS / Windows
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+$RECYCLE.BIN/
+
+# JetBrains
+.idea/
+*.iml
+
+# VS Code
+# Escolha UMA das opções abaixo:
+
+# [A] Ignorar tudo do .vscode
+#.vscode/
+
+# [B] Ignorar tudo, exceto os arquivos de projeto que você quiser versionar
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Arquivos de swap/lock temporários
+*.swp
+*.swo
+*.lock
+.nfs*
+
+# =============== Python / Django ============
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Distribuição/build
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Virtualenvs
+.venv*/
+.venv/
+venv/
+ENV/
+env/
+
+# Logs e caches
+*.log
+.cache/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.hypothesis/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Variáveis de ambiente / configs locais
+.env
+.env.*
+*.env
+.envrc
+settings_local.py
+
+# Banco local (se usar SQLite em dev)
+db.sqlite3
+*.sqlite3
+
+# Django collectstatic / media (ajuste se usar outros diretórios)
+staticfiles/
+media/
+
+# Celery / outros
+celerybeat-schedule
+celerybeat.pid
+
+# =============== Node / React / Vite ========
+# Node modules em QUALQUER subpasta
+**/node_modules/
+
+# Builds
+**/dist/
+**/build/
+*.tsbuildinfo
+
+# Caches / ferramentas
+**/.vite/
+**/.next/
+**/.turbo/
+**/.pnp/
+.pnp.cjs
+
+# Logs de gerenciadores de pacote
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# =============== Docker =====================
+.docker/
+docker-compose.override.yml
+*.local.yml
+*.env.docker*
